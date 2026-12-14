@@ -1,0 +1,25 @@
+{
+  "name": "marksheet-cli",
+  "version": "0.1.0",
+  "description": "Turn a CSV of exam marks into a ranked result sheet with percentages, grades, pass/fail and subject toppers",
+  "type": "module",
+  "main": "./src/marksheet.js",
+  "exports": {
+    ".": "./src/marksheet.js",
+    "./csv": "./src/csv.js"
+  },
+  "bin": {
+    "marksheet": "./bin/marksheet.js"
+  },
+  "files": ["src", "bin", "examples"],
+  "scripts": {
+    "test": "node --test",
+    "example": "node bin/marksheet.js examples/unit-test.csv --sort rank"
+  },
+  "keywords": ["marksheet", "result", "grades", "rank", "school", "teacher", "csv", "cli"],
+  "author": "Om Tayal",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
